@@ -1,0 +1,39 @@
+### Prompt: Build an App for Tracking and Predicting NSE ESM Stage Transitions
+
+The National Stock Exchange (NSE) has an **Enhanced Surveillance Measure (ESM)** framework under which stocks can move into **ESM Stage 1 or Stage 2**, or exit from them. These transitions are based on specific regulatory criteria — please research and familiarize yourself with the exact rules.
+
+I want you to build an application that accomplishes the following:
+
+---
+
+#### 📥 1. **Automated ESM List Extraction**
+
+* Monitor and automatically fetch daily updates from the [NSE Circulars page](https://www.nseindia.com/resources/exchange-communication-circulars).
+* Focus only on circulars with:
+
+  * **Subject**: “Applicability of Enhanced Surveillance Measure (ESM)”
+  * **Department**: “Surveillance & Investigation”
+* Extract and maintain a historical log of stocks entering or exiting **ESM Stage 1** or **Stage 2**.
+* If automation via this site becomes unreliable, feel free to explore alternative trustworthy data sources.
+
+---
+
+#### 📈 2. **Stock Price Data & Prediction Engine**
+
+* Integrate with a reliable stock price data source (e.g., NSE API, third-party APIs) to fetch historical and live stock data for the listed ESM stocks.
+* Use this data to analyze patterns and **predict** potential ESM transitions — i.e., when a stock may enter or exit ESM1/ESM2 based on price volatility, volume, or other parameters.
+* Keep this prediction logic flexible and modular so that thresholds/criteria can be updated easily.
+
+---
+
+#### 💰 3. **User-Focused Trading Insights**
+
+* Provide actionable insights to end users based on ESM data and predictions:
+
+  * Identify stocks likely to exit ESM (potential breakout opportunities).
+  * Warn about possible entries into ESM (potential risk zones).
+  * Show historical behavior of ESM stocks after transition.
+* Be creative: add visualizations, alerts, filtering/sorting tools, or even a scoring system to rank potential trades.
+* The goal is to help users **profit** from timely, data-driven decisions while being aware of the risks.
+
+---
